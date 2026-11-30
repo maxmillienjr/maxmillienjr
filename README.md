@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Based-Greater_Boston-1F6FEB?style=flat-square" alt="Greater Boston">
 </p>
 
-I build production AI systems and compliance-hardened backends end to end, from architecture through deployment. Recent work includes a LangGraph + Neo4j + PGVector memory engine that improved narrative coherence 40% over standard RAG, and a HIPAA-compliant telehealth platform with AES-256-GCM PHI encryption on GCP. I'm currently shipping booking and payments features for a health-tech client across Django/Celery and Next.js/GraphQL.
+I build production AI systems and compliance-hardened backends end to end, from architecture through deployment. Recent work includes a judged eval that showed whole-book prompt caching beating top-5 RAG for long manuscripts, and a HIPAA-compliant telehealth platform with AES-256-GCM encryption of clinical records on GCP. I'm currently shipping booking and payments features for a health-tech client across Django and Next.js/GraphQL.
 
 ---
 
@@ -37,8 +37,8 @@ The following repositories are sanitized, IP-free extractions of production arch
 ### Selected Outcomes
 
 - **40% narrative-coherence improvement** over standard RAG via a Stateless Specialist Pattern engine *(LangGraph · Neo4j · PGVector)*.
-- **HIPAA-compliant telehealth platform** with AES-256-GCM at rest and ambient AI clinical-note synthesis *(NestJS · Drizzle · Vertex AI Gemini · GCP BAA)*.
-- **Zero-downtime CI/CD** with 85% automated coverage across unit and E2E *(GitHub Actions · GCP · Terraform · Playwright · Jest)*.
+- **HIPAA-compliant telehealth platform** with AES-256-GCM application-layer encryption of clinical records and an AI dictation scribe *(NestJS · Drizzle · Vertex AI Gemini · GCP BAA)*.
+- **CI/CD on GitHub Actions to Cloud Run** with 80%+ Jest unit coverage on every PR and a Playwright end-to-end spec *(GitHub Actions · GCP · Terraform · Playwright · Jest)*.
 - **50% deployment-throughput gain** leading an 11-engineer team across 3 time zones on a hybrid GKE + on-prem cluster *(GitLab CI · Nexus · Helm)*.
 
 ---
@@ -49,7 +49,6 @@ The following repositories are sanitized, IP-free extractions of production arch
 ![Yarn Berry](https://img.shields.io/badge/Yarn_Berry-2C8EBB?style=flat-square&logo=yarn&logoColor=white)
 ![Monorepo](https://img.shields.io/badge/Monorepo-555?style=flat-square)
 ![DDD](https://img.shields.io/badge/Domain--Driven_Design-555?style=flat-square)
-![Event-Driven](https://img.shields.io/badge/Event--Driven_Microservices-555?style=flat-square)
 
 **Backend**  
 ![NestJS](https://img.shields.io/badge/NestJS_11-E0234E?style=flat-square&logo=nestjs&logoColor=white)
